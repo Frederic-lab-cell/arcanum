@@ -1,0 +1,119 @@
+{
+  "profile": {
+    "name": "Jean Frédéric Rakotomalala",
+    "brand": "ARCANUM",
+    "slogan": "Build • Innovate • Inspire",
+    "title": "Développeur logiciel & Administration des entreprises",
+    "tagline": "Je conçois des solutions numériques qui répondent à des problèmes concrets, à la croisée de l'informatique et de la gestion."
+  },
+  "contactInfo": {
+    "email": "ton-email@exemple.com",
+    "linkedin": "https://www.linkedin.com/in/ton-profil",
+    "github": "https://github.com/ton-utilisateur",
+    "location": "Antananarivo, Madagascar",
+    "cvUrl": "/cv.pdf"
+  },
+  "about": {
+    "paragraphs": [
+      "Je suis développeur logiciel et étudiant en administration des entreprises. Cette double formation me permet de comprendre à la fois les besoins métier et les contraintes techniques d'un projet.",
+      "Je conçois des applications web complètes, du frontend au backend, avec une attention particulière portée à la clarté du code et à l'expérience utilisateur."
+    ],
+    "interests": [
+      "Développement web full-stack",
+      "Intelligence artificielle et vision par ordinateur",
+      "Gestion de projet",
+      "Transformation numérique des entreprises"
+    ],
+    "goals": "Évoluer dans un environnement professionnel et académique international, en concevant des solutions numériques utiles et durables."
+  },
+  "education": [
+    {
+      "degree": "Licence en Informatique",
+      "school": "USVPA",
+      "period": "À compléter",
+      "description": "Formation en développement logiciel, bases de données et systèmes."
+    },
+    {
+      "degree": "Licence en Gestion",
+      "school": "IMGAM",
+      "period": "À compléter",
+      "description": "Formation en administration des entreprises et gestion de projet."
+    }
+  ],
+  "skillCategories": [
+    {
+      "title": "Frontend",
+      "iconName": "frontend",
+      "skills": [{ "name": "HTML" }, { "name": "CSS" }, { "name": "JavaScript" }, { "name": "React" }]
+    },
+    {
+      "title": "Backend",
+      "iconName": "backend",
+      "skills": [{ "name": "Node.js" }, { "name": "Express" }, { "name": "Python" }, { "name": "Flask" }]
+    },
+    {
+      "title": "Bases de données",
+      "iconName": "database",
+      "skills": [{ "name": "PostgreSQL" }, { "name": "MySQL" }]
+    },
+    {
+      "title": "Intelligence artificielle",
+      "iconName": "ai",
+      "skills": [{ "name": "LLM" }, { "name": "Computer Vision" }]
+    },
+    {
+      "title": "Outils",
+      "iconName": "tools",
+      "skills": [{ "name": "Git" }, { "name": "GitHub" }, { "name": "VS Code" }]
+    },
+    {
+      "title": "Gestion",
+      "iconName": "management",
+      "skills": [{ "name": "Administration des entreprises" }, { "name": "Gestion de projet" }]
+    }
+  ],
+  "experiences": [
+    {
+      "title": "Projets académiques et personnels",
+      "organization": "Réalisations",
+      "period": "À compléter",
+      "description": "Conception et développement d'applications web : gestion logistique et réservation maritime (SAINT-JUDE) et gestion de présence par reconnaissance faciale."
+    }
+  ],
+  "projects": [
+    {
+      "name": "SAINT-JUDE",
+      "tagline": "Gestion logistique et réservation maritime",
+      "context": "Application web destinée à gérer la logistique et les réservations de transport maritime, en remplaçant les démarches manuelles par un processus numérique.",
+      "objectives": [
+        "Simplifier la réservation pour les clients",
+        "Centraliser le suivi des réservations",
+        "Réduire les erreurs de gestion"
+      ],
+      "features": ["Réservation en ligne", "Confirmation des réservations", "Interface de gestion"],
+      "technologies": ["React", "TypeScript", "Node.js", "Express", "PostgreSQL"],
+      "results": "À compléter",
+      "codeUrl": "",
+      "demoUrl": ""
+    },
+    {
+      "name": "Face Recognition Attendance System",
+      "tagline": "Gestion de présence par reconnaissance faciale",
+      "context": "Application qui automatise la prise de présence grâce à la reconnaissance faciale, afin de gagner du temps et de limiter les fraudes.",
+      "objectives": [
+        "Automatiser la prise de présence",
+        "Identifier les personnes de manière fiable",
+        "Conserver un historique des présences"
+      ],
+      "features": [
+        "Détection et reconnaissance des visages",
+        "Enregistrement automatique de la présence",
+        "Consultation de l'historique"
+      ],
+      "technologies": ["Python", "Computer Vision"],
+      "results": "À compléter",
+      "codeUrl": "",
+      "demoUrl": ""
+    }
+  ]
+}
