@@ -32,7 +32,8 @@ function App() {
         <Contact />
       </main>
       <Footer />
-      {adminOpen && <AdminPanel />}
+      {/* Admin disponible uniquement en local (npm run dev) */}
+      {import.meta.env.DEV && adminOpen && <AdminPanel />}
     </>
   )
 }
